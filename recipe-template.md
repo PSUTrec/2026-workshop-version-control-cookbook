@@ -1,8 +1,8 @@
-# Put the title of your recipe here.
+# Ube Mochi
 
-## Write your name here.
+## Grayson Isbell
 
-Write a description of your recipe here.
+Bake this if you want to impress people with doing very little work. This is probably the simplest thing that I bake, and its the biggest crowd favorite. 
 
 <br />
 <div align="center">
@@ -10,9 +10,18 @@ Write a description of your recipe here.
 </div>
 <br />
 
-## Ingredients
+## Dry Ingredients
 
-* Write a list of ingredients here.
+* Sweet rice flour - 1 box
+* Sugar - 1/2 cup
+* Baking Powder - 
+* Salt - 1/2 tsp
+
+## Wet Ingredients
+* Coconut Milk
+* Vanilla - 1 tsp
+* Ube extract (or any other kind of extract) - 2 tsp
+* Food coloring if you want (I add some purple to make it prettier)
 
 ## Instructions
 
