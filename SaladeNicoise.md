@@ -1,10 +1,10 @@
 Use this file as a template to get started with your recipe. You can find the Markdown [here](/recipe-template.md?plain=1).
 
-# Put the title of your recipe here.
+# Summer Salade Nicoise
 
-## Write your name here.
+## Caleb W.
 
-Write a description of your recipe here.
+Not truly traditional but tasty.
 
 <br />
 <div align="center">
