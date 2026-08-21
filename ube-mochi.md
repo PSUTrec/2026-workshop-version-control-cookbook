@@ -11,14 +11,13 @@ The most "complicated" part about this recipe is the fact that the sweet rice fl
 This recipe is naturally gluten free and can be made vegan with some tweaks to the recipe. 
 
 <br />
-<div align="center">
-  If you'd like to include an image of the dish your recipe makes, you can copy it to your clipboard, open this file in the GitHub editor, and paste it where this text is. Otherwise, feel free to delete this section.
+<img width="455" height="563" alt="image" src="https://github.com/user-attachments/assets/60e944f8-1ad1-498d-9052-f05cf9390f2f" />
 </div>
 <br />
 
 ## Dry Ingredients
 
-* Sweet rice flour - 1 16 oz box (I use Mochiko brand)
+* Sweet rice flour - One 16 oz box (I use Mochiko brand)
 * Sugar - 1 cup
 * Baking Powder - 2 tsp
 * Salt - 1/2 tsp
@@ -46,3 +45,4 @@ This recipe is naturally gluten free and can be made vegan with some tweaks to t
 
 * It can cool in the pan
 * Wait until it cools before cutting (it will take a couple hours)
+* Cut into brownie sized pieces 
