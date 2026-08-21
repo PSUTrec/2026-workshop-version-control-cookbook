@@ -4,11 +4,6 @@ Use this file as a template to get started with your recipe. You can find the Ma
 
 ## By Yazeed Alrashdi
 
-1- Get a good streak
-2- Make sure to use a Cast Iron Skillet
-3- Cook the steak!! 
-
-You are welcome.. 
 
 
 <br />
