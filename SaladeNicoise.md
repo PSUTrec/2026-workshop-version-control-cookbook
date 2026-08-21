@@ -8,7 +8,8 @@ Write a description of your recipe here.
 
 <br />
 <div align="center">
-  If you'd like to include an image of the dish your recipe makes, you can copy it to your clipboard, open this file in the GitHub editor, and paste it where this text is. Otherwise, feel free to delete this section.
+<img width="1200" height="1800" alt="image" src="https://github.com/user-attachments/assets/5f08093f-29f7-4bd5-90a0-b8fccbab4186" />
+
 </div>
 <br />
 
