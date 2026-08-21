@@ -3,6 +3,7 @@
 ## Nana Ochiai
 
 Simple to make banana bread recipe, with melt-in-your-mouth texture and tastes amazing. ✨
+This is a very cool way to learn git and GitHub.
 
 <!--
 <br />
