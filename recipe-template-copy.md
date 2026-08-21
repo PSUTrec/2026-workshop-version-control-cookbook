@@ -15,7 +15,8 @@ Use this file as a template to get started with your recipe. You can find the Ma
 
 - New York Steak Cut
 - Olive Oil
-- Salt & Paper
+- Salt 🧂
+- Pepper 🧂
   
 
 ## Instructions
