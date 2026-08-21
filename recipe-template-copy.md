@@ -13,18 +13,26 @@ You are welcome..
 
 <br />
 <div align="center">
-  If you'd like to include an image of the dish your recipe makes, you can copy it to your clipboard, open this file in the GitHub editor, and paste it where this text is. Otherwise, feel free to delete this section.
+  [New York Steak](https://storage.googleapis.com/dyeitbjxwecace/beef-cuts-new-york-strip.html)
 </div>
 <br />
 
 ## Ingredients
 
-* Write a list of ingredients here.
+- New York Steak Cut
+- Olive Oil
+- Salt & Paper
+  
 
 ## Instructions
 
-1. Write step-by-step instructions here.
+1. Season the Steak
+2. Heat up the Cast Iron Skillet for at least 5-min on medium heat
+3. Cook the steak for 5-min on each sides ( this time should result in a Medium-Well finish )
+   - keep any eye on the heat and turn it down if it starts burning the steak.
+   - Cooking time depends on how you like to eat your steak.
+5. Bon Appétit!
 
 ## Serving Suggestions
 
-* Write serving suggestions here.
+Make sure to have a nice side dish! i.e. baked sweet potatoes or mashed potatoes. 
