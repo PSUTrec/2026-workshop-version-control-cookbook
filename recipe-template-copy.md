@@ -4,13 +4,12 @@ Use this file as a template to get started with your recipe. You can find the Ma
 
 ## By Yazeed Alrashdi
 
-
-
 <br />
-<div align="left">
-  ![New York Steak](https://diethood.com/wp-content/uploads/2023/05/new-york-strip-steak-13.jpg)
-</div>
+<p align="center">
+  <img src="https://diethood.com/wp-content/uploads/2023/05/new-york-strip-steak-13.jpg" alt="Image of Coding">
+</p>
 <br />
+
 
 ## Ingredients
 
