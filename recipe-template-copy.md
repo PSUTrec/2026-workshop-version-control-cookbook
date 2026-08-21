@@ -12,8 +12,8 @@ You are welcome..
 
 
 <br />
-<div align="center">
-  [New York Steak](https://storage.googleapis.com/dyeitbjxwecace/beef-cuts-new-york-strip.html)
+<div align="left">
+  ![New York Steak](https://diethood.com/wp-content/uploads/2023/05/new-york-strip-steak-13.jpg)
 </div>
 <br />
 
